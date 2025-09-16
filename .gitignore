@@ -1,0 +1,16 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uilds/
+[Bb]uild/
+[Bb]uild_*        # GIỮ docs/ để deploy, nên ignore các build tạm
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]serSettings/
+*.csproj
+*.sln
+*.user
+*.unitypackage
+# Đảm bảo KHÔNG ignore:
+!docs/
